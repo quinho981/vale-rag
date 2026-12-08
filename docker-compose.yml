@@ -2,9 +2,8 @@ services:
   api:
     build: .
     container_name: vale-rag-api
+    command: uv run uvicorn app.main:app --host 0.0.0.0 --port 8001 --reload --reload-dir app
     volumes:
       - .:/app
     ports:
       - "8001:8001"
-    tty: true
-    stdin_open: true
