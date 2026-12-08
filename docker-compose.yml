@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    container_name: vale-rag-api
+    volumes:
+      - .:/app
+    ports:
+      - "8001:8001"
+    tty: true
+    stdin_open: true
