@@ -14,7 +14,7 @@ services:
 
   db:
     container_name: vale-rag-db
-    image: chromadb/chroma:1.4.4
+    image: ghcr.io/chroma-core/chroma:1.5.9
     volumes:
       - chroma_db:/data
     ports:
